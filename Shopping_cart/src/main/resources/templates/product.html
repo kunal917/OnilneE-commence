@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Products</title>
+</head>
+
+<body>
+
+<div th:replace="base :: layout(~{::section})">
+
+<section class="product-page" >
+
+    <!-- SEARCH BAR AREA (BLUE) -->
+    <div class="search-bar-area">
+        <div class="container">
+            <form action="/product" method="get" class="search-form">
+                <input type="text"
+                       name="ch"
+                       class="form-control"
+                       placeholder="Search products...">
+
+                <button class="btn btn-light" type="submit">
+                    <i class="fa-solid fa-magnifying-glass"></i> Search
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="container-fluid mt-3">
+        <div class="row">
+
+            <!-- CATEGORIES -->
+            <div class="col-md-2">
+                <div class="list-group">
+                    <div class="list-group-item active">Categories</div>
+                    <a class="list-group-item list-group-item-action">Electronics</a>
+                    <a class="list-group-item list-group-item-action">Mobile Phone</a>
+                    <a class="list-group-item list-group-item-action">Clothes</a>
+                </div>
+            </div>
+
+            <!-- PRODUCTS -->
+            <div class="col-md-10">
+                <div class="card">
+                    <div class="card-body">
+                        <h3 class="text-center mb-4">Products</h3>
+
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="card text-center">
+                                    <img src="/img/laptop.jpeg"
+                                         class="card-img-top"
+                                         style="height:150px; object-fit:cover;">
+
+                                    <div class="card-body">
+                                        <p class="fw-bold">Laptop</p>
+                                        <p>₹50,000 <span class="text-success">20% off</span></p>
+                                        <a  href="/viewproduct"class="btn btn-primary btn-sm w-100">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+							
+							<div class="col-md-3">
+							                              <div class="card text-center">
+							                                  <img src="/img/laptop.jpeg"
+							                                       class="card-img-top"
+							                                       style="height:150px; object-fit:cover;">
+
+							                                  <div class="card-body">
+							                                      <p class="fw-bold">Laptop</p>
+							                                      <p>₹50,000 <span class="text-success">20% off</span></p>
+							                                      <a  href="/viewproduct" class="btn btn-primary btn-sm w-100">View Details</a>
+							                                  </div>
+							                              </div>
+							                          </div>
+													  <div class="col-md-3">
+													                                <div class="card text-center">
+													                                    <img src="/img/laptop.jpeg"
+													                                         class="card-img-top"
+													                                         style="height:150px; object-fit:cover;">
+
+													                                    <div class="card-body">
+													                                        <p class="fw-bold">Laptop</p>
+													                                        <p>₹50,000 <span class="text-success">20% off</span></p>
+													                                        <a   href="/viewproduct" class="btn btn-primary btn-sm w-100">View Details</a>
+													                                    </div>
+													                                </div>
+													                            </div>
+																				<div class="col-md-3">
+																				                              <div class="card text-center">
+																				                                  <img src="/img/laptop.jpeg"
+																				                                       class="card-img-top"
+																				                                       style="height:150px; object-fit:cover;">
+
+																				                                  <div class="card-body">
+																				                                      <p class="fw-bold">Laptop</p>
+																				                                      <p>₹50,000 <span class="text-success">20% off</span></p>
+																				                                      <a  href="/viewproduct"  class="btn btn-primary btn-sm w-100">View Details</a>
+																				                                  </div>
+																				                              </div>
+																				                          </div>
+																										
+                            <!-- more products -->
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+</div>
+
+<style>
+/* SEARCH BAR AREA */
+.search-bar-area {
+    background-color: #0d6efd;
+    padding: 33px 0;
+	
+}
+
+/* SEARCH FORM */
+.search-form {
+    display: flex;
+	
+    gap: 10px;
+	
+}
+
+.search-form input {
+    flex: 1;
+}
+</style>
+
+</body>
+</html>

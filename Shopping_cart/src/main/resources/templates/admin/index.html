@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	
+<body>
+
+<div th:replace="base :: layout(~{::section})">
+	<section>
+	    <div class="container p-5">
+
+	        <p class="text-center fs-3 fw-bold">Admin Dashboard</p>
+
+	        <div class="row mt-4 g-4">
+
+	            <!-- Add Product -->
+	            <div class="col-md-4">
+	                <a href="loadAddProduct" class="text-decoration-none">
+	                    <div class="card dashboard-card">
+	                        <div class="card-body text-center">
+	                            <i class="fa-solid fa-square-plus icon text-primary"></i>
+	                            <p class="fs-5 fw-bold text-primary mt-2">Add Product</p>
+	                        </div>
+	                    </div>
+	                </a>
+	            </div>
+
+	            <!-- Category -->
+	            <div class="col-md-4">
+	                <a href="/admin/category" class="text-decoration-none">
+	                    <div class="card dashboard-card">
+	                        <div class="card-body text-center">
+								<i class="fa-solid fa-layer-group icon text-primary"></i>
+
+	                            <p class="fs-5 fw-bold text-primary mt-2">Category</p>
+	                        </div>
+	                    </div>
+	                </a>
+	            </div>
+
+	            <!-- View Product -->
+	            <div class="col-md-4">
+	                <a href="#" class="text-decoration-none">
+	                    <div class="card dashboard-card">
+	                        <div class="card-body text-center">
+	                            <i class="fa-solid fa-book icon text-danger"></i>
+	                            <p class="fs-5 fw-bold text-primary mt-2">View Product</p>
+	                        </div>
+	                    </div>
+	                </a>
+	            </div>
+
+	            <!-- Orders -->
+	            <div class="col-md-4">
+	                <a href="#" class="text-decoration-none">
+	                    <div class="card dashboard-card">
+	                        <div class="card-body text-center">
+	                            <i class="fa-solid fa-box icon text-warning"></i>
+	                            <p class="fs-5 fw-bold text-primary mt-2">Orders</p>
+	                        </div>
+	                    </div>
+	                </a>
+	            </div>
+
+	            <!-- User -->
+	            <div class="col-md-4">
+	                <a href="#" class="text-decoration-none">
+	                    <div class="card dashboard-card">
+	                        <div class="card-body text-center">
+	                            <i class="fa-solid fa-user icon text-primary"></i>
+	                            <p class="fs-5 fw-bold text-primary mt-2">User</p>
+	                        </div>
+	                    </div>
+	                </a>
+	            </div>
+
+	            <!-- Add Admin -->
+	            <div class="col-md-4">
+	                <a href="#" class="text-decoration-none">
+	                    <div class="card dashboard-card">
+	                        <div class="card-body text-center">
+	                            <i class="fa-solid fa-user-plus icon text-primary"></i>
+	                            <p class="fs-5 fw-bold text-primary mt-2">Add Admin</p>
+	                        </div>
+	                    </div>
+	                </a>
+	            </div>
+
+	        </div>
+	    </div>
+		<style>		.dashboard-card {
+		    height: 160px;
+		    display: flex;
+		    align-items: center;
+		    justify-content: center;
+		    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+		    border-radius: 8px;
+		    transition: all 0.3s ease;
+		}
+
+		.dashboard-card:hover {
+		    transform: translateY(-5px);
+		    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+		}
+
+		.icon {
+		    font-size: 45px;
+		}
+</style>
+	</section>
+
+		</div>
+		</body>
+		</html>

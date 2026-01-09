@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<div th:replace="base :: layout(~{::section})">
+    <section>
+        <div class="container mt-5">
+            <div class="card shadow p-4">
+                <div class="row align-items-center">
+
+                    <!-- Image column -->
+                    <div class="col-md-5 text-center">
+                        <img src="/img/laptop.jpeg"
+                             alt="Laptop Image"
+                             class="img-fluid"
+                             style="max-height:400px;">
+                    </div>
+
+                    <!-- Product Details -->
+                    <div class="col-md-7">
+                        <h3 class="mb-3">MacBook Pro</h3>
+
+                        <p class="text-muted">
+                            <b>Description:</b><br>
+                            MacBook Pro 15 inch, powerful performance with premium design.
+                        </p>
+
+                        <p>
+                            <b>Status:</b>
+                            <span class="badge bg-success">Available</span>
+                        </p>
+
+                        <p>
+                            <b>Category:</b> Electronics<br>
+                            <b>Policy:</b> 7 Days Replacement & Return
+                        </p>
+
+                        <h4 class="text-dark mt-3">
+                            ₹50,000
+                            <small class="text-muted fs-6">0% off</small>
+                        </h4>
+
+                        <!-- Features -->
+                        <div class="row text-center mt-4">
+                            <div class="col">
+                                💵<br>
+                                <small>Cash On Delivery</small>
+                            </div>
+                            <div class="col">
+                                🔄<br>
+                                <small>Return Available</small>
+                            </div>
+                            <div class="col">
+                                🚚<br>
+                                <small>Free Shipping</small>
+                            </div>
+                        </div>
+
+                        <!-- Button -->
+                        <button class="btn btn-danger w-100 mt-4">
+                            Add To Cart
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
